@@ -23,7 +23,7 @@ I'm Alfred Mavwu, a Software Developer building web and mobile applications, bac
 
 ## Selected Projects
 
-### [Thought2Project](https://github.com/mavwu/ProjectPath) — `Beta`
+### Thought2Project — `Beta`
 
 A full-stack platform that helps students and builders turn early project ideas into structured directions, research options, and actionable plans.
 
