@@ -35,7 +35,7 @@ Currently known as **ClassReport ZM**, this actively developed demonstration pla
 
 **Demonstrates:** Web application development, role-based functionality, data management, reporting workflows, and administrative interfaces
 
-[View Live Demo](https://ClassReportZM.mavwu.com) &nbsp;·&nbsp; [Watch Video Demo](https://youtu.be/o3-Bq_cMPws) &nbsp;·&nbsp; [View Repository](https://github.com/mavwu/ClassReportZM)
+[View Live Demo](https://ClassReportZM.mavwu.com) &nbsp;·&nbsp; [Watch Video Demo](https://youtu.be/o3-Bq_cMPws)
 
 Interested in a school demonstration or partnership? [Get in touch](#contact).
 
