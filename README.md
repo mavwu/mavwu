@@ -1,64 +1,90 @@
-# Hey, I'm Alfred Mavwu 👋
+# Alfred Mavwu
 
-**Software Developer** — I take real problems and build practical software around them.
-Web platforms, mobile apps, workflow tools, and systems that people can actually use.
+### Software Developer | Web & Mobile Applications | Backend APIs & System Integration
 
-📍 Zambia &nbsp;|&nbsp; 🎓 BSc Computer Science, Mulungushi University &nbsp;|&nbsp; 💼 Software Developer at [Ride Yanga]
+I'm Alfred Mavwu, a Software Developer building web and mobile applications, backend APIs, and connected software systems. I work across the application stack to turn practical requirements into usable software.
 
----
+📍 Zambia &nbsp;·&nbsp; 🎓 BSc Computer Science, Mulungushi University &nbsp;·&nbsp; 💼 Software Developer at Ride Yanga
 
-## 🧠 What I'm About
-
-I build software that solves clear, real-world problems — not demos, not just experiments.
-My focus is on practical systems for businesses, schools, and teams in Zambia and beyond.
-
-- 🚖 Supporting technical operations and development at **Ride Yanga** (ride-hailing + tourism startup in Livingstone)
-- 🤖 Building **[paperclip-ollama-adapter-mavwu](https://www.npmjs.com/package/paperclip-ollama-adapter-mavwu)** — an npm package that connects Paperclip AI to local Ollama LLMs, with agent identity support
-- 🛠️ Building practical digital tools for Zambian businesses, students, and workflows
+[Portfolio](https://www.mavwu.com/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/alfred-mavwu/) &nbsp;·&nbsp; [Email](mailto:alfredmavwu@gmail.com)
 
 ---
 
-## 🛠️ My Stack
+## What I Work On
 
-**Frontend & UI**
-`HTML` `CSS` `JavaScript` `Responsive Design`
+- Responsive web applications and administrative dashboards
+- Flutter mobile applications and Android user flows
+- Backend APIs, application logic, and database-backed systems
+- Authentication, sessions, and role-based functionality
+- Third-party API integration and connections between apps, websites, dashboards, backends, and databases
+- Testing, debugging, deployment, and maintenance of software features
+
+---
+
+## Selected Projects
+
+### [Thought2Project](https://github.com/mavwu/ProjectPath) — `Beta`
+
+A full-stack platform that helps students and builders turn early project ideas into structured directions, research options, and actionable plans.
+
+**Built with:** Next.js, TypeScript, Prisma, PostgreSQL, authentication, and server-side sessions
+
+### School Academic Management Platform — `Active Demo / In Progress`
+
+Currently known as **ClassReport ZM**, this actively developed demonstration platform is designed to help Zambian schools manage learners and classes, subjects, assessments and marks, attendance, grades, averages and positions, academic performance insights, and end-of-term learner report cards.
+
+**Demonstrates:** Web application development, role-based functionality, data management, reporting workflows, and administrative interfaces
+
+[View Live Demo](https://ClassReportZM.mavwu.com) &nbsp;·&nbsp; [Watch Video Demo](https://youtu.be/o3-Bq_cMPws) &nbsp;·&nbsp; [View Repository](https://github.com/mavwu/ClassReportZM)
+
+Interested in a school demonstration or partnership? [Get in touch](#contact).
+
+### LodgeDesk — `Demo / In Progress`
+
+A full-stack lodge booking and administration system with public room and booking flows, protected administration features, room management, booking management, and dashboard summaries.
+
+**Built with:** React, Vite, Node.js, Express, PostgreSQL, Prisma, and JWT authentication
+
+### [Climate Smart Agriculture App](https://csa-website-nine.vercel.app/) — `Completed Academic Project`
+
+A Flutter mobile application providing weather information, alerts, forecasts, and climate-smart farming guidance for Zambian smallholder farmers.
+
+**Built with:** Flutter, Dart, REST APIs, OpenWeather, location services, and decision-support logic
+
+### [Paperclip Ollama Adapter](https://www.npmjs.com/package/paperclip-ollama-adapter-mavwu) — `Published Experimental Integration`
+
+A TypeScript adapter connecting Paperclip AI with locally hosted Ollama language models through an OpenAI-compatible interface.
+
+**Demonstrates:** TypeScript package development, API compatibility, and software integration
+
+---
+
+## Technical Skills
+
+**Web**
+
+`HTML` `CSS` `JavaScript` `TypeScript` `React` `Next.js`
 
 **Mobile**
-`Flutter` `Dart` `Android`
 
-**Backend & Data**
-`Node.js` `Express.js` `PostgreSQL` `SQLite` `REST APIs` `Firebase`
+`Flutter` `Dart` `Android Development`
 
-**Languages**
-`JavaScript` `TypeScript` `Dart` `Python` `Java`
+**Backend & APIs**
 
-**Tools**
-`Git` `Vercel` `Render` `Postman` `VS Code`
+`Node.js` `Express` `Laravel` `FastAPI` `REST APIs` `Authentication` `Server-side Application Logic`
 
----
+**Databases & Services**
 
-## 🚀 Featured Projects
+`PostgreSQL` `SQLite` `Firebase` `Prisma`
 
-| Project | What it does | Stack |
-|---|---|---|
-| 🤖 **paperclip-ollama-adapter-mavwu** | Published npm package — connects Paperclip AI to local Ollama LLMs via OpenAI-compatible API. Supports chat and agent identity. | TypeScript |
-| 🌾 **Climate Smart Agriculture App** | Mobile app giving smallholder farmers weather insights and climate-smart farming guidance for better decisions | Flutter, OpenWeather API |
-| 📦 **StockFlow** | Real-time inventory and cash flow management for small businesses | Flutter, Firebase |
-| ✍️ **Blogging Platform** | Full-stack publishing platform with auth, sessions, and CRUD workflows | Node.js, Express, SQLite |
-| 💰 **CashTrack-ZM** | Lightweight business tool for invoices, payment recording, receipts, and customer debt tracking | JavaScript |
-| 🎓 **EZ-Statements-ZM** | Mobile app for easy ECZ e-statement access for Zambian students | Flutter, Dart |
-| 💼 **ZedWork-App** | Offline toolkit helping Zambian youth build CVs and apply for jobs | HTML, JS |
-| 📡 **NearbyLynk** | Flutter-based offline messaging system for nearby real-time communication | Flutter, Dart |
-| 🔍 **Public Profile Analyzer** | Checks username availability across major social platforms — built as a Python/Flask utility tool | Python, Flask |
+**Development & Delivery**
+
+`Git` `GitHub` `Postman` `Vercel` `Netlify` `Render`
 
 ---
 
-## 📬 Let's Connect
+## Contact
 
-If you're a recruiter, client, or developer who wants to collaborate — reach out.
+I'm open to software development opportunities, technical collaboration, and selected client work.
 
-🌐 [www.mavwu.com](https://www.mavwu.com) &nbsp;|&nbsp; 💬 [WhatsApp](https://wa.me/260972073035) &nbsp;|&nbsp; 📧 alfredmavwu@gmail.com
-
----
-
-*Building practical software, one real problem at a time.*
+[Portfolio](https://www.mavwu.com/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/alfred-mavwu/) &nbsp;·&nbsp; [GitHub](https://github.com/mavwu) &nbsp;·&nbsp; [WhatsApp](https://wa.me/260972073035) &nbsp;·&nbsp; [Email](mailto:alfredmavwu@gmail.com)
