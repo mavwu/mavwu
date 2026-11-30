@@ -1,90 +1,62 @@
 # Alfred Mavwu
 
-### Software Developer | Web & Mobile Applications | Backend APIs & System Integration
+**Software Developer | Mobile, Backend & Production Systems**
 
-I'm Alfred Mavwu, a Software Developer building web and mobile applications, backend APIs, and connected software systems. I work across the application stack to turn practical requirements into usable software.
+I build practical web, mobile and workflow systems, from requirements and architecture through implementation, testing, deployment and maintenance. Based in Zambia. BSc Computer Science, Mulungushi University.
 
-📍 Zambia &nbsp;·&nbsp; 🎓 BSc Computer Science, Mulungushi University &nbsp;·&nbsp; 💼 Software Developer at Ride Yanga
+[Portfolio](https://www.mavwu.com/) · [Engineering case studies](https://www.mavwu.com/case-studies.html) · [CV](https://www.mavwu.com/cv/Alfred_Mavwu_CV.pdf) · [LinkedIn](https://www.linkedin.com/in/alfred-mavwu/)
 
-[Portfolio](https://www.mavwu.com/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/alfred-mavwu/) &nbsp;·&nbsp; [Email](mailto:alfredmavwu@gmail.com)
+## Professional engineering
 
----
+**Software Developer — Ride Yanga | April 2026–present**
 
-## What I Work On
+- Built an internal Flutter Operations application with authenticated staff workflows, service monitoring, alerts and reporting.
+- Develop customer and driver mobile applications, Laravel/PHP APIs and administrative systems, including booking, pricing, scheduling and notification workflows.
+- Established a Codemagic iOS build and TestFlight workflow and supported public Android and iOS customer app releases.
+- Investigate production failures, staging reliability, API usage, device performance and release risks.
 
-- Responsive web applications and administrative dashboards
-- Flutter mobile applications and Android user flows
-- Backend APIs, application logic, and database-backed systems
-- Authentication, sessions, and role-based functionality
-- Third-party API integration and connections between apps, websites, dashboards, backends, and databases
-- Testing, debugging, deployment, and maintenance of software features
+**Independent software delivery**
 
----
+Designed, developed and deployed a PHP/MySQL election platform for Development Three Sixty; trained polling officers and supported live voting in October 2026.
 
-## Selected Projects
+[Ride Yanga case study](https://www.mavwu.com/case-studies.html#ride-yanga) · [Client delivery case study](https://www.mavwu.com/development-three-sixty.html)
 
-### Thought2Project — `Beta`
+## Selected public repositories
 
-A full-stack platform that helps students and builders turn early project ideas into structured directions, research options, and actionable plans.
+| Repository | Engineering focus |
+| --- | --- |
+| [Paperclip–Ollama Adapter](https://github.com/mavwu/paperclip-ollama-adapter-mavwu) | TypeScript integration, local inference, cancellation, deadlines and a documented 484-test release-candidate suite. |
+| [Alfy Work Intelligence](https://github.com/mavwu/Alfy-Work-Intelligence) | Local-first evidence capture, read-only Git scanning, SQLite search and structured reporting. |
+| [Repo Doctor](https://github.com/mavwu/repo-doctor) | Read-only repository health analysis, maintenance triage and structured findings. |
+| [LodgeDesk](https://github.com/mavwu/LodgeDesk) | Full-stack booking and administrative workflows with Express, PostgreSQL and Prisma. |
 
-**Built with:** Next.js, TypeScript, Prisma, PostgreSQL, authentication, and server-side sessions
+## Products and engineering case studies
 
-### School Academic Management Platform — `Active Demo / In Progress`
+| Project | Focus and status |
+| --- | --- |
+| [WorkSpace](https://www.mavwu.com/workspace.html) | Phone-first GitHub-connected development workspace, with editing and interruption-recovery workflows. |
+| [ClassReport ZM](https://www.mavwu.com/case-studies.html#detailed-projects) | Public school workflow demo and a separate connected pilot with tenant-scoped PostgreSQL, role authorisation and row-level security. |
+| [Climate-Smart Agriculture](https://www.mavwu.com/case-studies.html#csa) | Flutter/Firebase prototype with a self-hosted FastAPI weather gateway, caching and request budgets. Agricultural guidance remains experimental. |
+| [Application recovery](https://www.mavwu.com/application-recovery.html) | Restored two applications on a self-managed Ubuntu VPS using Docker, Coolify, MariaDB, DNS and TLS. |
+| [NearbyLynk and Mavwu Apps](https://www.mavwu.com/case-studies.html#project-index) | Android nearby communication and independent application distribution projects under development. |
+| [RotMode](https://rotmode.app/) | Interactive games, authentication, analytics and sandbox payment workflows. |
 
-Currently known as **ClassReport ZM**, this actively developed demonstration platform is designed to help Zambian schools manage learners and classes, subjects, assessments and marks, attendance, grades, averages and positions, academic performance insights, and end-of-term learner report cards.
+Professional and private project source code is not published here. Case studies describe the relevant work without exposing confidential systems or user data.
 
-**Demonstrates:** Web application development, role-based functionality, data management, reporting workflows, and administrative interfaces
+## Technical capabilities
 
-[View Live Demo](https://ClassReportZM.mavwu.com) &nbsp;·&nbsp; [Watch Video Demo](https://youtu.be/o3-Bq_cMPws)
-
-Interested in a school demonstration or partnership? [Get in touch](#contact).
-
-### LodgeDesk — `Demo / In Progress`
-
-A full-stack lodge booking and administration system with public room and booking flows, protected administration features, room management, booking management, and dashboard summaries.
-
-**Built with:** React, Vite, Node.js, Express, PostgreSQL, Prisma, and JWT authentication
-
-### [Climate Smart Agriculture App](https://csa-website-nine.vercel.app/) — `Completed Academic Project`
-
-A Flutter mobile application providing weather information, alerts, forecasts, and climate-smart farming guidance for Zambian smallholder farmers.
-
-**Built with:** Flutter, Dart, REST APIs, OpenWeather, location services, and decision-support logic
-
-### [Paperclip Ollama Adapter](https://www.npmjs.com/package/paperclip-ollama-adapter-mavwu) — `Published Experimental Integration`
-
-A TypeScript adapter connecting Paperclip AI with locally hosted Ollama language models through an OpenAI-compatible interface.
-
-**Demonstrates:** TypeScript package development, API compatibility, and software integration
-
----
-
-## Technical Skills
-
-**Web**
-
-`HTML` `CSS` `JavaScript` `TypeScript` `React` `Next.js`
-
-**Mobile**
-
-`Flutter` `Dart` `Android Development`
-
-**Backend & APIs**
-
-`Node.js` `Express` `Laravel` `FastAPI` `REST APIs` `Authentication` `Server-side Application Logic`
-
-**Databases & Services**
-
-`PostgreSQL` `SQLite` `Firebase` `Prisma`
-
-**Development & Delivery**
-
-`Git` `GitHub` `Postman` `Vercel` `Netlify` `Render`
-
----
+| Area | Tools and experience |
+| --- | --- |
+| Mobile | Flutter, Dart, Android/iOS builds, Firebase Cloud Messaging |
+| Backend | Laravel, PHP, Node.js, Express, FastAPI, REST APIs |
+| Web | TypeScript, JavaScript, React, Next.js |
+| Data | PostgreSQL, MySQL/MariaDB, SQLite, Firebase, Prisma |
+| Integration | Google Maps/Routes, OAuth, authentication, sandbox payment workflows |
+| Infrastructure | Ubuntu, SSH, Docker, Coolify, Cloudflare, DNS, TLS |
+| Engineering | Git/GitHub, automated testing, release planning, debugging, requirements analysis and technical documentation |
 
 ## Contact
 
-I'm open to software development opportunities, technical collaboration, and selected client work.
+Open to software engineering roles, selected freelance engagements and technical collaboration.
 
-[Portfolio](https://www.mavwu.com/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/alfred-mavwu/) &nbsp;·&nbsp; [GitHub](https://github.com/mavwu) &nbsp;·&nbsp; [WhatsApp](https://wa.me/260972073035) &nbsp;·&nbsp; [Email](mailto:alfredmavwu@gmail.com)
+[Portfolio](https://www.mavwu.com/) · [LinkedIn](https://www.linkedin.com/in/alfred-mavwu/) · [Email](mailto:alfredmavwu@gmail.com)
