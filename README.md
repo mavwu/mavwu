@@ -29,7 +29,6 @@ Based in Zambia. BSc Computer Science, Mulungushi University.
 | [LodgeDesk](https://github.com/mavwu/LodgeDesk) | Booking and administrative workflows with Express, PostgreSQL and Prisma. |
 | [CSA project showcase](https://github.com/mavwu/csa-website) | Web showcase for the agriculture application; mobile and backend source are separate. |
 | [Bright Minds Support Centre](https://github.com/mavwu/Bright-Minds-Support-Centre) | Responsive tutoring website focused on clear service presentation. |
-| [ICT461 Course Registration](https://github.com/mavwu/ict461-course-registration) | Academic frontend exercise with semantic HTML, responsive CSS and client-side validation. |
 
 ## Products, experiments and case studies
 
