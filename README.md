@@ -1,62 +1,77 @@
 # Alfred Mavwu
 
-**Software Developer | Mobile, Backend & Production Systems**
+**Software Developer · Independent Product Builder · Systems Enthusiast**
 
-I build practical web, mobile and workflow systems, from requirements and architecture through implementation, testing, deployment and maintenance. Based in Zambia. BSc Computer Science, Mulungushi University.
+I build and explore software across mobile, web, backend systems, developer tools, infrastructure and simulations. I enjoy taking an idea from problem discovery and architecture to implementation, testing and delivery — and learning what happens when it meets real-world constraints.
 
-[Portfolio](https://www.mavwu.com/) · [Engineering case studies](https://www.mavwu.com/case-studies.html) · [CV](https://www.mavwu.com/cv/Alfred_Mavwu_CV.pdf) · [LinkedIn](https://www.linkedin.com/in/alfred-mavwu/)
+Based in Zambia. BSc Computer Science, Mulungushi University.
 
-## Professional engineering
+[Portfolio](https://www.mavwu.com/) · [Case studies & experiments](https://www.mavwu.com/case-studies.html) · [CV](https://www.mavwu.com/cv/Alfred_Mavwu_CV.pdf) · [LinkedIn](https://www.linkedin.com/in/alfred-mavwu/)
 
-**Software Developer — Ride Yanga | April 2026–present**
+## What I build
 
-- Built an internal Flutter Operations application with authenticated staff workflows, service monitoring, alerts and reporting.
-- Develop customer and driver mobile applications, Laravel/PHP APIs and administrative systems, including booking, pricing, scheduling and notification workflows.
-- Established a Codemagic iOS build and TestFlight workflow and supported public Android and iOS customer app releases.
-- Investigate production failures, staging reliability, API usage, device performance and release risks.
-
-**Independent software delivery**
-
-Designed, developed and deployed a PHP/MySQL election platform for Development Three Sixty; trained polling officers and supported live voting in October 2026.
-
-[Ride Yanga case study](https://www.mavwu.com/case-studies.html#ride-yanga) · [Client delivery case study](https://www.mavwu.com/development-three-sixty.html)
-
-## Selected public repositories
-
-| Repository | Engineering focus |
+| Area | Selected work |
 | --- | --- |
-| [Paperclip–Ollama Adapter](https://github.com/mavwu/paperclip-ollama-adapter-mavwu) | TypeScript integration, local inference, cancellation, deadlines and a documented 484-test release-candidate suite. |
+| Mobile & offline systems | NearbyLynk (nearby messaging), Mavwu File Manager, CSA (agriculture), personal finance prototypes |
+| Web products & business systems | ClassReport ZM, Thought2Project, LodgeDesk, Londolola, client election software |
+| Developer tools & local AI | WorkSpace, Alfy Work Intelligence, Repo Doctor, Paperclip–Ollama Adapter |
+| Utilities & distribution | File Toolbox, Mavwu Apps |
+| Games & simulation | RotMode, EvoCivilization, procedural life simulation prototypes |
+| Infrastructure & reliability | Self-managed Ubuntu VPS, container deployments, API gateways, database recovery and application maintenance |
+
+## Selected public code
+
+| Repository | What to explore |
+| --- | --- |
+| [Paperclip–Ollama Adapter](https://github.com/mavwu/paperclip-ollama-adapter-mavwu) | TypeScript adapter for local model inference; cancellation, deadlines and a documented 484-test release-candidate suite. |
 | [Alfy Work Intelligence](https://github.com/mavwu/Alfy-Work-Intelligence) | Local-first evidence capture, read-only Git scanning, SQLite search and structured reporting. |
-| [Repo Doctor](https://github.com/mavwu/repo-doctor) | Read-only repository health analysis, maintenance triage and structured findings. |
-| [LodgeDesk](https://github.com/mavwu/LodgeDesk) | Full-stack booking and administrative workflows with Express, PostgreSQL and Prisma. |
+| [Repo Doctor](https://github.com/mavwu/repo-doctor) | Read-only repository analysis and maintenance triage with structured findings. |
+| [LodgeDesk](https://github.com/mavwu/LodgeDesk) | Booking and administrative workflows with Express, PostgreSQL and Prisma. |
+| [CSA project showcase](https://github.com/mavwu/csa-website) | Web showcase for the agriculture application; mobile and backend source are separate. |
+| [Bright Minds Support Centre](https://github.com/mavwu/Bright-Minds-Support-Centre) | Responsive tutoring website focused on clear service presentation. |
+| [ICT461 Course Registration](https://github.com/mavwu/ict461-course-registration) | Academic frontend exercise with semantic HTML, responsive CSS and client-side validation. |
 
-## Products and engineering case studies
+## Products, experiments and case studies
 
-| Project | Focus and status |
+### Education and research
+- [WorkSpace](https://www.mavwu.com/workspace.html) — phone-first GitHub-connected development workspace.
+- [ClassReport ZM](https://www.mavwu.com/case-studies.html#detailed-projects) — school workflow demo and separate connected PostgreSQL pilot.
+- [Thought2Project](https://www.mavwu.com/case-studies.html#thought2project) — academic idea discovery, saved directions and provider abstraction.
+- [Climate-Smart Agriculture](https://www.mavwu.com/case-studies.html#csa) — Flutter/Firebase prototype with a hosted FastAPI weather gateway; agricultural guidance remains experimental.
+
+### Utilities, connectivity and independent products
+- [NearbyLynk](https://www.mavwu.com/case-studies.html#nearbylynk) — Android-first nearby communication, media transfer and reconnection work; device QA ongoing.
+- [Mavwu File Manager](https://www.mavwu.com/case-studies.html#file-manager) — Android storage navigation, archive handling, previews and cancellable file operations.
+- [File Toolbox](https://www.mavwu.com/case-studies.html#file-toolbox) — browser-local PDF and image processing without a document-processing server.
+- [Mavwu Apps](https://www.mavwu.com/case-studies.html#mavwu-apps) — independent APK publishing and distribution; acceptance testing ongoing.
+- [Londolola](https://www.mavwu.com/case-studies.html#londolola) — client-enquiry intake and tracking.
+- [RotMode](https://www.mavwu.com/case-studies.html#product-systems) — interactive browser games, analytics and sandbox commerce.
+
+### Simulation and exploratory engineering
+- [EvoCivilization](https://www.mavwu.com/case-studies.html#evocivilization) — seeded offline Godot simulation with data-oriented population state.
+- [Life simulation](https://www.mavwu.com/case-studies.html#life-simulation) — experimental Flutter/Dart simulation, state transitions and local persistence.
+
+## Professional and client delivery
+
+**Ride Yanga — Software Developer (April 2026–present).** Built the internal Operations Flutter app; contribute to customer and driver apps, Laravel APIs, booking and dispatch workflows, mobile releases, production support and release readiness. [Case study](https://www.mavwu.com/case-studies.html#ride-yanga).
+
+**Development Three Sixty — independent software delivery.** Built and deployed an election platform, trained polling officers and supported live voting. [Case study](https://www.mavwu.com/development-three-sixty.html).
+
+**Infrastructure — independent engineering.** Restored two applications following a hosting migration to a self-managed VPS. [Recovery case study](https://www.mavwu.com/application-recovery.html).
+
+Private and employer-owned repositories remain private. Project notes distinguish deployed products, tested implementations, prototypes and proposed features.
+
+## Technical interests and tools
+
+| Area | Technologies |
 | --- | --- |
-| [WorkSpace](https://www.mavwu.com/workspace.html) | Phone-first GitHub-connected development workspace, with editing and interruption-recovery workflows. |
-| [ClassReport ZM](https://www.mavwu.com/case-studies.html#detailed-projects) | Public school workflow demo and a separate connected pilot with tenant-scoped PostgreSQL, role authorisation and row-level security. |
-| [Climate-Smart Agriculture](https://www.mavwu.com/case-studies.html#csa) | Flutter/Firebase prototype with a self-hosted FastAPI weather gateway, caching and request budgets. Agricultural guidance remains experimental. |
-| [Application recovery](https://www.mavwu.com/application-recovery.html) | Restored two applications on a self-managed Ubuntu VPS using Docker, Coolify, MariaDB, DNS and TLS. |
-| [NearbyLynk and Mavwu Apps](https://www.mavwu.com/case-studies.html#project-index) | Android nearby communication and independent application distribution projects under development. |
-| [RotMode](https://rotmode.app/) | Interactive games, authentication, analytics and sandbox payment workflows. |
+| Languages | Dart, TypeScript, JavaScript, PHP, Python, Java, SQL, GDScript |
+| Mobile & web | Flutter, React, Next.js, Vite, HTML/CSS, Godot |
+| Backend & data | Laravel, Express, FastAPI, PostgreSQL, MariaDB/MySQL, SQLite, Firebase |
+| Integrations | REST APIs, OAuth, FCM, GitHub, Google Maps, Ollama |
+| Infrastructure | Linux, SSH, Docker, Coolify, Cloudflare, DNS/TLS, CI/CD workflows |
+| Engineering | System design, requirements discovery, testing, debugging, privacy, accessibility, performance and release management |
 
-Professional and private project source code is not published here. Case studies describe the relevant work without exposing confidential systems or user data.
-
-## Technical capabilities
-
-| Area | Tools and experience |
-| --- | --- |
-| Mobile | Flutter, Dart, Android/iOS builds, Firebase Cloud Messaging |
-| Backend | Laravel, PHP, Node.js, Express, FastAPI, REST APIs |
-| Web | TypeScript, JavaScript, React, Next.js |
-| Data | PostgreSQL, MySQL/MariaDB, SQLite, Firebase, Prisma |
-| Integration | Google Maps/Routes, OAuth, authentication, sandbox payment workflows |
-| Infrastructure | Ubuntu, SSH, Docker, Coolify, Cloudflare, DNS, TLS |
-| Engineering | Git/GitHub, automated testing, release planning, debugging, requirements analysis and technical documentation |
-
-## Contact
-
-Open to software engineering roles, selected freelance engagements and technical collaboration.
+I am interested in building useful products, exploring technical ideas, and making software more reliable and accessible.
 
 [Portfolio](https://www.mavwu.com/) · [LinkedIn](https://www.linkedin.com/in/alfred-mavwu/) · [Email](mailto:alfredmavwu@gmail.com)
